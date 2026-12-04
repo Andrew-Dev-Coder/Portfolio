@@ -1,4 +1,5 @@
 The design and source code of this site (HTML, CSS, layout, assets used for styling) are licensed under the Apache License 2.0. Text content, photographs, and other media are excluded from this licence and remain © Andrew Nicholoson, all rights reserved.
+Visual Studio Code, VS Code, and the Visual Studio Code icon are trademarks of Microsoft Corporation. All rights reserved.
 
                                  Apache License
                            Version 2.0, January 2004
@@ -184,4 +185,3 @@ The design and source code of this site (HTML, CSS, layout, assets used for styl
    See the License for the specific language governing permissions and
    limitations under the License.
 
-Visual Studio Code, VS Code, and the Visual Studio Code icon are trademarks of Microsoft Corporation. All rights reserved.
